@@ -83,7 +83,7 @@ request time, so a running Docker image can be reconfigured without a rebuild).
 | `LLM_PROVIDER` | `openai` \| `anthropic` \| `zai` \| `none` \| *(empty = auto)* | Picks the provider. Auto-detect order: `OPENAI_API_KEY` → `ANTHROPIC_API_KEY` → optional SDK → retrieval-only. |
 | `OPENAI_API_KEY` | key | Enables the OpenAI-compatible path. |
 | `OPENAI_BASE_URL` | URL | Point it at any OpenAI-compatible endpoint. |
-| `LLM_MODEL` | model name | Defaults: `gpt-4o-mini` / `claude-sonnet-4-5`; on OpenRouter, a free model (`nvidia/nemotron-3.5-lightning:free`). Hindi answers need solid Devanagari — gpt-4o / claude-sonnet / glm-4.7 all qualify. |
+| `LLM_MODEL` | model name | Defaults: `gpt-4o-mini` / `claude-sonnet-4-5`; on OpenRouter, a free model (`google/gemma-4-26b-a4b-it:free`). Hindi answers need solid Devanagari — gpt-4o / claude-sonnet / glm-4.7 all qualify. |
 | `OPENROUTER_API_KEY` | key | Alias for `OPENAI_API_KEY` when the base URL is OpenRouter. |
 | `ANTHROPIC_API_KEY` | key | Enables the Anthropic path. |
 | `LLM_MAX_TOKENS` | number | Output cap per answer (default 700, clamped 128–2000). |
@@ -138,7 +138,7 @@ Total cost: **$0/month** on Vercel Hobby + OpenRouter free models.
    | `LLM_PROVIDER` | `openai` |
    | `OPENAI_BASE_URL` | `https://openrouter.ai/api/v1` |
    | `OPENAI_API_KEY` | your `sk-or-…` key |
-   | `LLM_MODEL` | *(leave empty)* — defaults to a current free model (`nvidia/nemotron-3.5-lightning:free`; see `OPENROUTER_DEFAULT_FREE_MODEL` in `src/lib/llm.ts`) |
+   | `LLM_MODEL` | *(leave empty)* — defaults to a current free model (`google/gemma-4-26b-a4b-it:free`; see `OPENROUTER_DEFAULT_FREE_MODEL` in `src/lib/llm.ts`) |
 
    Optional: `OPENROUTER_HTTP_REFERER` = your domain, `LLM_MAX_TOKENS=700`.
 5. **Deploy**, then test at your `*.vercel.app` URL in a private window.

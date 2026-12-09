@@ -46,7 +46,7 @@ export class ProviderUnavailableError extends Error {
  * current `:free` model from https://openrouter.ai/models?max_price=0).
  * Prefer models with solid Devanagari for Hindi answers.
  */
-export const OPENROUTER_DEFAULT_FREE_MODEL = "nvidia/nemotron-3.5-lightning:free";
+export const OPENROUTER_DEFAULT_FREE_MODEL = "google/gemma-4-26b-a4b-it:free";
 
 /**
  * Free fallbacks on different upstream providers (one provider's 429
@@ -54,7 +54,7 @@ export const OPENROUTER_DEFAULT_FREE_MODEL = "nvidia/nemotron-3.5-lightning:free
  * auto-router over whatever free models remain.
  */
 export const OPENROUTER_DEFAULT_FREE_FALLBACKS = [
-  "meta/muse-ember-1.1:free",
+  "google/gemma-4-31b-it:free",
   "openrouter/free",
 ];
 
@@ -186,7 +186,9 @@ export async function* withModelFallback(
       lastError = err;
     }
   }
-  throw lastError instanceof Error ? lastError : new Error("model returned an empty response");
+  throw lastError instanceof Error
+    ? lastError
+    : new Error(`all models returned empty responses (${models.join(", ")})`);
 }
 
 async function* openaiDeltas(

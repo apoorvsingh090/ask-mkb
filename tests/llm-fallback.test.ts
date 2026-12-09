@@ -53,6 +53,12 @@ describe("withModelFallback", () => {
     ).rejects.toThrow("connection reset");
   });
 
+  it("names the candidates when every model returns an empty stream", async () => {
+    await expect(
+      collect(withModelFallback(["a", "b"], () => yields()))
+    ).rejects.toThrow("all models returned empty responses (a, b)");
+  });
+
   it("throws the last error when every candidate fails", async () => {
     await expect(
       collect(withModelFallback(["a", "b"], (m) => fails(`boom-${m}`)))
