@@ -46,7 +46,7 @@ export class ProviderUnavailableError extends Error {
  * current `:free` model from https://openrouter.ai/models?max_price=0).
  * Prefer models with solid Devanagari for Hindi answers.
  */
-export const OPENROUTER_DEFAULT_FREE_MODEL = "google/gemma-4-31b-it:free";
+export const OPENROUTER_DEFAULT_FREE_MODEL = "nvidia/nemotron-3.5-lightning:free";
 
 /**
  * Free fallbacks on different upstream providers (one provider's 429
