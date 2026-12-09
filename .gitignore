@@ -1,0 +1,38 @@
+# dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# next.js
+.next/
+out/
+next-env.d.ts.bak
+
+# production
+build/
+dist/
+
+# environment — never commit keys
+.env
+.env.local
+.env.*.local
+
+# logs
+*.log
+npm-debug.log*
+
+# next.js cache
+cache/
+
+# misc
+.DS_Store
+*.pem
+coverage/
+.vercel
+tsconfig.tsbuildinfo
+
+# pipeline secrets / scratch — never commit
+data/notegpt_cookie.txt
+data/*.log
+data/fetch_fails.json

@@ -1,0 +1,1034 @@
+[
+ {
+  "div": 129,
+  "panel_year": 2025,
+  "part": 76,
+  "date_label": "28 December 2025",
+  "date": "2025-12-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_dec2025.mp3"
+ },
+ {
+  "div": 128,
+  "panel_year": 2025,
+  "part": 75,
+  "date_label": "30 November 2025",
+  "date": "2025-11-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_nov2025.mp3"
+ },
+ {
+  "div": 127,
+  "panel_year": 2025,
+  "part": 74,
+  "date_label": "26 October 2025",
+  "date": "2025-10-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_oct2025.mp3"
+ },
+ {
+  "div": 126,
+  "panel_year": 2025,
+  "part": 73,
+  "date_label": "28 September 2025",
+  "date": "2025-09-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_sep2025.mp3"
+ },
+ {
+  "div": 125,
+  "panel_year": 2025,
+  "part": 72,
+  "date_label": "31 August 2025",
+  "date": "2025-08-31",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_aug2025.mp3"
+ },
+ {
+  "div": 124,
+  "panel_year": 2025,
+  "part": 71,
+  "date_label": "27 July 2025",
+  "date": "2025-07-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jul2025.mp3"
+ },
+ {
+  "div": 123,
+  "panel_year": 2025,
+  "part": 70,
+  "date_label": "29 June 2025",
+  "date": "2025-06-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jun2025.mp3"
+ },
+ {
+  "div": 122,
+  "panel_year": 2025,
+  "part": 69,
+  "date_label": "25 May 2025",
+  "date": "2025-05-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_may2025.mp3"
+ },
+ {
+  "div": 121,
+  "panel_year": 2025,
+  "part": 68,
+  "date_label": "27 April 2025",
+  "date": "2025-04-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_apr2025.mp3"
+ },
+ {
+  "div": 120,
+  "panel_year": 2025,
+  "part": 67,
+  "date_label": "30 March 2025",
+  "date": "2025-03-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_mar2025.mp3"
+ },
+ {
+  "div": 119,
+  "panel_year": 2025,
+  "part": 66,
+  "date_label": "23 February 2025",
+  "date": "2025-02-23",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_feb2025.mp3"
+ },
+ {
+  "div": 118,
+  "panel_year": 2025,
+  "part": 65,
+  "date_label": "19 January 2025",
+  "date": "2025-01-19",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jan2025.mp3"
+ },
+ {
+  "div": 117,
+  "panel_year": 2024,
+  "part": 64,
+  "date_label": "29 December 2024",
+  "date": "2024-12-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_dec2024.mp3"
+ },
+ {
+  "div": 116,
+  "panel_year": 2024,
+  "part": 63,
+  "date_label": "24 November 2024",
+  "date": "2024-11-24",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_nov2024.mp3"
+ },
+ {
+  "div": 115,
+  "panel_year": 2024,
+  "part": 62,
+  "date_label": "27 October 2024",
+  "date": "2024-10-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_oct2024.mp3"
+ },
+ {
+  "div": 114,
+  "panel_year": 2024,
+  "part": 61,
+  "date_label": "29 September 2024",
+  "date": "2024-09-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_sep2024.mp3"
+ },
+ {
+  "div": 113,
+  "panel_year": 2024,
+  "part": 60,
+  "date_label": "25 August 2024",
+  "date": "2024-08-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_aug2024.mp3"
+ },
+ {
+  "div": 112,
+  "panel_year": 2024,
+  "part": 59,
+  "date_label": "28 July 2024",
+  "date": "2024-07-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jul2024.mp3"
+ },
+ {
+  "div": 111,
+  "panel_year": 2024,
+  "part": 58,
+  "date_label": "30 June 2024",
+  "date": "2024-06-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jun2024.mp3"
+ },
+ {
+  "div": 110,
+  "panel_year": 2024,
+  "part": 57,
+  "date_label": "25 February 2024",
+  "date": "2024-02-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_feb2024.mp3"
+ },
+ {
+  "div": 109,
+  "panel_year": 2024,
+  "part": 56,
+  "date_label": "28 January 2024",
+  "date": "2024-01-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jan2024.mp3"
+ },
+ {
+  "div": 108,
+  "panel_year": 2023,
+  "part": 55,
+  "date_label": "31 December 2023",
+  "date": "2023-12-31",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_dec2023.mp3"
+ },
+ {
+  "div": 107,
+  "panel_year": 2023,
+  "part": 54,
+  "date_label": "26 November 2023",
+  "date": "2023-11-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_nov2023.mp3"
+ },
+ {
+  "div": 106,
+  "panel_year": 2023,
+  "part": 53,
+  "date_label": "29 October 2023",
+  "date": "2023-10-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_oct2023.mp3"
+ },
+ {
+  "div": 105,
+  "panel_year": 2023,
+  "part": 52,
+  "date_label": "24 September 2023",
+  "date": "2023-09-24",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_sep2023.mp3"
+ },
+ {
+  "div": 104,
+  "panel_year": 2023,
+  "part": 51,
+  "date_label": "27 August 2023",
+  "date": "2023-08-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_aug2023.mp3"
+ },
+ {
+  "div": 103,
+  "panel_year": 2023,
+  "part": 50,
+  "date_label": "30 July 2023",
+  "date": "2023-07-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jul2023.mp3"
+ },
+ {
+  "div": 102,
+  "panel_year": 2023,
+  "part": 49,
+  "date_label": "18 June 2023",
+  "date": "2023-06-18",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jun2023.mp3"
+ },
+ {
+  "div": 101,
+  "panel_year": 2023,
+  "part": 48,
+  "date_label": "28 May 2023",
+  "date": "2023-05-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_may2023.mp3"
+ },
+ {
+  "div": 100,
+  "panel_year": 2023,
+  "part": 47,
+  "date_label": "30 April 2023",
+  "date": "2023-04-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_apr2023.mp3"
+ },
+ {
+  "div": 99,
+  "panel_year": 2023,
+  "part": 46,
+  "date_label": "26 March 2023",
+  "date": "2023-03-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_mar2023.mp3"
+ },
+ {
+  "div": 98,
+  "panel_year": 2023,
+  "part": 45,
+  "date_label": "26 February 2023",
+  "date": "2023-02-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_feb2023.mp3"
+ },
+ {
+  "div": 97,
+  "panel_year": 2023,
+  "part": 44,
+  "date_label": "29 January 2023",
+  "date": "2023-01-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jan2023.mp3"
+ },
+ {
+  "div": 96,
+  "panel_year": 2022,
+  "part": 43,
+  "date_label": "25 December 2022",
+  "date": "2022-12-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_dec2022.mp3"
+ },
+ {
+  "div": 95,
+  "panel_year": 2022,
+  "part": 42,
+  "date_label": "27 November 2022",
+  "date": "2022-11-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_nov2022.mp3"
+ },
+ {
+  "div": 94,
+  "panel_year": 2022,
+  "part": 41,
+  "date_label": "30 October 2022",
+  "date": "2022-10-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_oct2022.mp3"
+ },
+ {
+  "div": 93,
+  "panel_year": 2022,
+  "part": 40,
+  "date_label": "25 September 2022",
+  "date": "2022-09-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_sep2022.mp3"
+ },
+ {
+  "div": 92,
+  "panel_year": 2022,
+  "part": 39,
+  "date_label": "28 August 2022",
+  "date": "2022-08-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_aug2022.mp3"
+ },
+ {
+  "div": 91,
+  "panel_year": 2022,
+  "part": 38,
+  "date_label": "31 July 2022",
+  "date": "2022-07-31",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jul2022.mp3"
+ },
+ {
+  "div": 90,
+  "panel_year": 2022,
+  "part": 37,
+  "date_label": "26 June 2022",
+  "date": "2022-06-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jun2022.mp3"
+ },
+ {
+  "div": 89,
+  "panel_year": 2022,
+  "part": 36,
+  "date_label": "29 May 2022",
+  "date": "2022-05-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_may2022.mp3"
+ },
+ {
+  "div": 88,
+  "panel_year": 2022,
+  "part": 35,
+  "date_label": "24 April 2022",
+  "date": "2022-04-24",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_apr2022.mp3"
+ },
+ {
+  "div": 87,
+  "panel_year": 2022,
+  "part": 34,
+  "date_label": "27 March 2022",
+  "date": "2022-03-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_mar2022.mp3"
+ },
+ {
+  "div": 86,
+  "panel_year": 2022,
+  "part": 33,
+  "date_label": "27 February 2022",
+  "date": "2022-02-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_feb2022.mp3"
+ },
+ {
+  "div": 85,
+  "panel_year": 2022,
+  "part": 32,
+  "date_label": "30 January 2022",
+  "date": "2022-01-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jan2022.mp3"
+ },
+ {
+  "div": 84,
+  "panel_year": 2021,
+  "part": 31,
+  "date_label": "26 December 2021",
+  "date": "2021-12-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_dec2021.mp3"
+ },
+ {
+  "div": 83,
+  "panel_year": 2021,
+  "part": 30,
+  "date_label": "28 November 2021",
+  "date": "2021-11-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_nov2021.mp3"
+ },
+ {
+  "div": 82,
+  "panel_year": 2021,
+  "part": 29,
+  "date_label": "24 October 2021",
+  "date": "2021-10-24",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_oct2021.mp3"
+ },
+ {
+  "div": 81,
+  "panel_year": 2021,
+  "part": 28,
+  "date_label": "26 September 2021",
+  "date": "2021-09-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_sep2021.mp3"
+ },
+ {
+  "div": 80,
+  "panel_year": 2021,
+  "part": 27,
+  "date_label": "29 August 2021",
+  "date": "2021-08-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_aug2021.mp3"
+ },
+ {
+  "div": 79,
+  "panel_year": 2021,
+  "part": 26,
+  "date_label": "25 July 2021",
+  "date": "2021-07-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jul2021.mp3"
+ },
+ {
+  "div": 78,
+  "panel_year": 2021,
+  "part": 25,
+  "date_label": "27 June 2021",
+  "date": "2021-06-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jun2021.mp3"
+ },
+ {
+  "div": 77,
+  "panel_year": 2021,
+  "part": 24,
+  "date_label": "30 May 2021",
+  "date": "2021-05-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_may2021.mp3"
+ },
+ {
+  "div": 76,
+  "panel_year": 2021,
+  "part": 23,
+  "date_label": "25 April 2021",
+  "date": "2021-04-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_apr2021.mp3"
+ },
+ {
+  "div": 75,
+  "panel_year": 2021,
+  "part": 22,
+  "date_label": "28 March 2021",
+  "date": "2021-03-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_mar2021.mp3"
+ },
+ {
+  "div": 74,
+  "panel_year": 2021,
+  "part": 21,
+  "date_label": "28 February 2021",
+  "date": "2021-02-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_feb2021.mp3"
+ },
+ {
+  "div": 73,
+  "panel_year": 2021,
+  "part": 20,
+  "date_label": "31 January 2021",
+  "date": "2021-01-31",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jan2021.mp3"
+ },
+ {
+  "div": 72,
+  "panel_year": 2020,
+  "part": 19,
+  "date_label": "27 December 2020",
+  "date": "2020-12-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_dec2020.mp3"
+ },
+ {
+  "div": 71,
+  "panel_year": 2020,
+  "part": 18,
+  "date_label": "29 November 2020",
+  "date": "2020-11-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_nov2020.mp3"
+ },
+ {
+  "div": 70,
+  "panel_year": 2020,
+  "part": 17,
+  "date_label": "25 October 2020",
+  "date": "2020-10-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_oct2020.mp3"
+ },
+ {
+  "div": 69,
+  "panel_year": 2020,
+  "part": 16,
+  "date_label": "27 September 2020",
+  "date": "2020-09-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_sep2020.mp3"
+ },
+ {
+  "div": 68,
+  "panel_year": 2020,
+  "part": 15,
+  "date_label": "30 August 2020",
+  "date": "2020-08-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_aug2020.mp3"
+ },
+ {
+  "div": 67,
+  "panel_year": 2020,
+  "part": 14,
+  "date_label": "26 July 2020",
+  "date": "2020-07-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_july2020.mp3"
+ },
+ {
+  "div": 66,
+  "panel_year": 2020,
+  "part": 13,
+  "date_label": "28 June 2020",
+  "date": "2020-06-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_june2020.mp3"
+ },
+ {
+  "div": 65,
+  "panel_year": 2020,
+  "part": 12,
+  "date_label": "31 May 2020",
+  "date": "2020-05-31",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_may2020.mp3"
+ },
+ {
+  "div": 64,
+  "panel_year": 2020,
+  "part": 11,
+  "date_label": "26 April 2020",
+  "date": "2020-04-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_april2020.mp3"
+ },
+ {
+  "div": 63,
+  "panel_year": 2020,
+  "part": 10,
+  "date_label": "29 March 2020",
+  "date": "2020-03-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_march2020.mp3"
+ },
+ {
+  "div": 62,
+  "panel_year": 2020,
+  "part": 9,
+  "date_label": "23 February 2020",
+  "date": "2020-02-23",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_feb2020.mp3"
+ },
+ {
+  "div": 61,
+  "panel_year": 2020,
+  "part": 8,
+  "date_label": "26 January 2020",
+  "date": "2020-01-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jan2020.mp3"
+ },
+ {
+  "div": 60,
+  "panel_year": 2020,
+  "part": 7,
+  "date_label": "29 December 2019",
+  "date": "2019-12-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_dec2019.mp3"
+ },
+ {
+  "div": 59,
+  "panel_year": 2020,
+  "part": 6,
+  "date_label": "24 November 2019",
+  "date": "2019-11-24",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_nov2019.mp3"
+ },
+ {
+  "div": 58,
+  "panel_year": 2020,
+  "part": 5,
+  "date_label": "27 October 2019",
+  "date": "2019-10-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_oct2019.mp3"
+ },
+ {
+  "div": 57,
+  "panel_year": 2020,
+  "part": 4,
+  "date_label": "29 September 2019",
+  "date": "2019-09-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_sep2019.mp3"
+ },
+ {
+  "div": 56,
+  "panel_year": 2020,
+  "part": 3,
+  "date_label": "25 August 2019",
+  "date": "2019-08-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_aug2019.mp3"
+ },
+ {
+  "div": 55,
+  "panel_year": 2020,
+  "part": 2,
+  "date_label": "28 July 2019",
+  "date": "2019-07-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_july2019.mp3"
+ },
+ {
+  "div": 54,
+  "panel_year": 2020,
+  "part": 1,
+  "date_label": "30 June 2019",
+  "date": "2019-06-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_june2019.mp3"
+ },
+ {
+  "div": 53,
+  "panel_year": 2020,
+  "part": 53,
+  "date_label": "24 February 2019",
+  "date": "2019-02-24",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_feb2019.mp3"
+ },
+ {
+  "div": 52,
+  "panel_year": 2020,
+  "part": 52,
+  "date_label": "27 January 2019",
+  "date": "2019-01-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat2019jan.mp3"
+ },
+ {
+  "div": 51,
+  "panel_year": 2018,
+  "part": 51,
+  "date_label": "30 December 2018",
+  "date": "2018-12-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_dec2018.mp3"
+ },
+ {
+  "div": 50,
+  "panel_year": 2018,
+  "part": 50,
+  "date_label": "25 November 2018",
+  "date": "2018-11-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_nov2018.mp3"
+ },
+ {
+  "div": 49,
+  "panel_year": 2018,
+  "part": 49,
+  "date_label": "28 October 2018",
+  "date": "2018-10-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_oct2018.mp3"
+ },
+ {
+  "div": 48,
+  "panel_year": 2018,
+  "part": 48,
+  "date_label": "30 September 2018",
+  "date": "2018-09-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_sep2018.mp3"
+ },
+ {
+  "div": 47,
+  "panel_year": 2018,
+  "part": 47,
+  "date_label": "26 August 2018",
+  "date": "2018-08-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_aug2018.MP3"
+ },
+ {
+  "div": 46,
+  "panel_year": 2018,
+  "part": 46,
+  "date_label": "29 July 2018",
+  "date": "2018-07-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_july2018.mp3"
+ },
+ {
+  "div": 45,
+  "panel_year": 2018,
+  "part": 45,
+  "date_label": "24 June 2018",
+  "date": "2018-06-24",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_june2018.mp3"
+ },
+ {
+  "div": 44,
+  "panel_year": 2018,
+  "part": 44,
+  "date_label": "27 May 2018",
+  "date": "2018-05-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_may2018.mp3"
+ },
+ {
+  "div": 43,
+  "panel_year": 2018,
+  "part": 43,
+  "date_label": "29 April 2018",
+  "date": "2018-04-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_apr2018.mp3"
+ },
+ {
+  "div": 42,
+  "panel_year": 2018,
+  "part": 42,
+  "date_label": "25 March 2018",
+  "date": "2018-03-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_mar2018.mp3"
+ },
+ {
+  "div": 41,
+  "panel_year": 2018,
+  "part": 41,
+  "date_label": "25 February 2018",
+  "date": "2018-02-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_feb2018.mp3"
+ },
+ {
+  "div": 40,
+  "panel_year": 2018,
+  "part": 40,
+  "date_label": "28 January 2018",
+  "date": "2018-01-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jan2018.mp3"
+ },
+ {
+  "div": 39,
+  "panel_year": 2017,
+  "part": 39,
+  "date_label": "31 December 2017",
+  "date": "2017-12-31",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_dec2017.mp3"
+ },
+ {
+  "div": 38,
+  "panel_year": 2017,
+  "part": 38,
+  "date_label": "26 November 2017",
+  "date": "2017-11-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_nov2017.mp3"
+ },
+ {
+  "div": 37,
+  "panel_year": 2017,
+  "part": 37,
+  "date_label": "29 October 2017",
+  "date": "2017-10-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_oct2017.mp3"
+ },
+ {
+  "div": 36,
+  "panel_year": 2017,
+  "part": 36,
+  "date_label": "24 September 2017",
+  "date": "2017-09-24",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_sep2017.mp3"
+ },
+ {
+  "div": 35,
+  "panel_year": 2017,
+  "part": 35,
+  "date_label": "27 August 2017",
+  "date": "2017-08-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_aug2017.mp3"
+ },
+ {
+  "div": 34,
+  "panel_year": 2017,
+  "part": 34,
+  "date_label": "30 July 2017",
+  "date": "2017-07-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_july2017.mp3"
+ },
+ {
+  "div": 33,
+  "panel_year": 2017,
+  "part": 33,
+  "date_label": "25 June 2017",
+  "date": "2017-06-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_june2017.mp3"
+ },
+ {
+  "div": 32,
+  "panel_year": 2017,
+  "part": 32,
+  "date_label": "28 May 2017",
+  "date": "2017-05-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_may2017.mp3"
+ },
+ {
+  "div": 31,
+  "panel_year": 2017,
+  "part": 31,
+  "date_label": "30 April 2017",
+  "date": "2017-04-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_april2017.mp3"
+ },
+ {
+  "div": 30,
+  "panel_year": 2017,
+  "part": 30,
+  "date_label": "26 March 2017",
+  "date": "2017-03-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_march2017.mp3"
+ },
+ {
+  "div": 29,
+  "panel_year": 2017,
+  "part": 29,
+  "date_label": "26 February 2017",
+  "date": "2017-02-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_feb2017.mp3"
+ },
+ {
+  "div": 28,
+  "panel_year": 2017,
+  "part": 28,
+  "date_label": "29 January 2017",
+  "date": "2017-01-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_jan2017.mp3"
+ },
+ {
+  "div": 27,
+  "panel_year": 2016,
+  "part": 27,
+  "date_label": "25 December 2016",
+  "date": "2016-12-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_dec2016.mp3"
+ },
+ {
+  "div": 26,
+  "panel_year": 2016,
+  "part": 26,
+  "date_label": "27 November 2016",
+  "date": "2016-11-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_nov2016.mp3"
+ },
+ {
+  "div": 25,
+  "panel_year": 2016,
+  "part": 25,
+  "date_label": "30 October 2016",
+  "date": "2016-10-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_oct2016.mp3"
+ },
+ {
+  "div": 24,
+  "panel_year": 2016,
+  "part": 24,
+  "date_label": "25 September 2016",
+  "date": "2016-09-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_sep2016.mp3"
+ },
+ {
+  "div": 23,
+  "panel_year": 2016,
+  "part": 23,
+  "date_label": "28 August 2016",
+  "date": "2016-08-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_aug2016.mp3"
+ },
+ {
+  "div": 22,
+  "panel_year": 2016,
+  "part": 22,
+  "date_label": "31 July 2016",
+  "date": "2016-07-31",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_31july2016.mp3"
+ },
+ {
+  "div": 21,
+  "panel_year": 2016,
+  "part": 21,
+  "date_label": "26 June 2016",
+  "date": "2016-06-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_26jun2016.mp3"
+ },
+ {
+  "div": 20,
+  "panel_year": 2016,
+  "part": 20,
+  "date_label": "22 May 2016",
+  "date": "2016-05-22",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_may2016.mp3"
+ },
+ {
+  "div": 19,
+  "panel_year": 2016,
+  "part": 19,
+  "date_label": "24 April 2016",
+  "date": "2016-04-24",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_24april2016.mp3"
+ },
+ {
+  "div": 18,
+  "panel_year": 2016,
+  "part": 18,
+  "date_label": "27 March 2016",
+  "date": "2016-03-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_27march2016.mp3"
+ },
+ {
+  "div": 17,
+  "panel_year": 2016,
+  "part": 17,
+  "date_label": "28 February 2016",
+  "date": "2016-02-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_28feb2016.mp3"
+ },
+ {
+  "div": 16,
+  "panel_year": 2016,
+  "part": 16,
+  "date_label": "31 January 2016",
+  "date": "2016-01-31",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_31jan2016.mp3"
+ },
+ {
+  "div": 15,
+  "panel_year": 2015,
+  "part": 15,
+  "date_label": "27 December 2015",
+  "date": "2015-12-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_27dec2015.mp3"
+ },
+ {
+  "div": 14,
+  "panel_year": 2015,
+  "part": 14,
+  "date_label": "29 November 2015",
+  "date": "2015-11-29",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_29nov2015.mp3"
+ },
+ {
+  "div": 13,
+  "panel_year": 2015,
+  "part": 13,
+  "date_label": "25 October 2015",
+  "date": "2015-10-25",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_25oct2015.mp3"
+ },
+ {
+  "div": 12,
+  "panel_year": 2015,
+  "part": 12,
+  "date_label": "20 September 2015",
+  "date": "2015-09-20",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_20sep2015.mp3"
+ },
+ {
+  "div": 11,
+  "panel_year": 2015,
+  "part": 11,
+  "date_label": "30 August 2015",
+  "date": "2015-08-30",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_30aug2015.mp3"
+ },
+ {
+  "div": 10,
+  "panel_year": 2015,
+  "part": 10,
+  "date_label": "26 July 2015",
+  "date": "2015-07-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_26july2015.mp3"
+ },
+ {
+  "div": 9,
+  "panel_year": 2015,
+  "part": 9,
+  "date_label": "28 June 2015",
+  "date": "2015-06-28",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_28june2015.mp3"
+ },
+ {
+  "div": 8,
+  "panel_year": 2015,
+  "part": 8,
+  "date_label": "31 May 2015",
+  "date": "2015-05-31",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_may2015.mp3"
+ },
+ {
+  "div": 7,
+  "panel_year": 2015,
+  "part": 7,
+  "date_label": "26 April 2015",
+  "date": "2015-04-26",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_26april15.mp3"
+ },
+ {
+  "div": 6,
+  "panel_year": 2015,
+  "part": 6,
+  "date_label": "22 March 2015",
+  "date": "2015-03-22",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_22march15.mp3"
+ },
+ {
+  "div": 5,
+  "panel_year": 2015,
+  "part": 5,
+  "date_label": "22 February 2015",
+  "date": "2015-02-22",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_22feb15.mp3"
+ },
+ {
+  "div": 4,
+  "panel_year": 2015,
+  "part": 4,
+  "date_label": "27 January 2015",
+  "date": "2015-01-27",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_27jan15.mp3"
+ },
+ {
+  "div": 3,
+  "panel_year": 2014,
+  "part": 3,
+  "date_label": "14 December 2014",
+  "date": "2014-12-14",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/MAN-KI-BAAT3-FINAL-14TH-DECEMBER-2014.mp3"
+ },
+ {
+  "div": 2,
+  "panel_year": 2014,
+  "part": 2,
+  "date_label": "2 November 2014",
+  "date": "2014-11-02",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/mannkibaat_nov2014.mp3"
+ },
+ {
+  "div": 1,
+  "panel_year": 2014,
+  "part": 1,
+  "date_label": "3 October 2014",
+  "date": "2014-10-03",
+  "audio_url": "https://playhls.media.nic.in/webcast/video/newsonair/media/3rd-oct-2014mann-ki-baat-audio.mp3"
+ }
+]

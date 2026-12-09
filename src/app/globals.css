@@ -1,0 +1,239 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "InterVar";
+  src: url("/fonts/inter-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "InterVar";
+  src: url("/fonts/inter-500.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "InterVar";
+  src: url("/fonts/inter-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "InterVar";
+  src: url("/fonts/inter-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "InterVar";
+  src: url("/fonts/inter-800.woff2") format("woff2");
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Anton";
+  src: url("/fonts/anton.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JBMono";
+  src: url("/fonts/jbmono-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JBMono";
+  src: url("/fonts/jbmono-600.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NotoDev";
+  src: url("/fonts/noto-devanagari.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@theme inline {
+  --color-ink: #f4f2ee;
+  --color-dim: #9b9a95;
+  --color-faint: #6b6a66;
+  --color-bg: #0a0a0b;
+  --color-panel: #131315;
+  --color-panel2: #191a1c;
+  --color-line: #26272b;
+  --color-line2: #33353a;
+  --color-saffron: #ff9933;
+  --color-saffron-dim: #b36b1f;
+  --color-green: #3fb950;
+  --font-sans: "InterVar", "NotoDev", system-ui, -apple-system, sans-serif;
+  --font-display: "Anton", "NotoDev", "Arial Narrow", Impact, sans-serif;
+  --font-mono: "JBMono", ui-monospace, "SF Mono", monospace;
+  --font-deva: "NotoDev", "InterVar", system-ui, sans-serif;
+}
+
+html {
+  background: var(--color-bg);
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background:
+    radial-gradient(1200px 600px at 85% -10%, rgba(255, 153, 51, 0.08), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(63, 185, 80, 0.05), transparent 60%),
+    var(--color-bg);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(255, 153, 51, 0.35);
+  color: #fff;
+}
+
+/* thin scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2c2d31 transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #2c2d31;
+  border-radius: 4px;
+}
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.display {
+  font-family: var(--font-display);
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  line-height: 0.94;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* Devanagari body text: line-height needs room for matras */
+.deva {
+  font-family: var(--font-deva);
+  line-height: 1.9;
+}
+
+.grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.5;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+}
+
+.hairline {
+  border-bottom: 1px solid var(--color-line);
+}
+
+/* tricolor micro-rule — the only flag reference, deliberately small */
+.tricolor {
+  height: 3px;
+  border-radius: 2px;
+  background: linear-gradient(
+    to right,
+    var(--color-saffron) 0%,
+    var(--color-saffron) 33.3%,
+    #f4f2ee 33.3%,
+    #f4f2ee 66.6%,
+    var(--color-green) 66.6%,
+    var(--color-green) 100%
+  );
+}
+
+/* citation chip */
+.cite {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.35rem;
+  height: 1.35rem;
+  padding: 0 0.3rem;
+  margin: 0 0.12rem;
+  vertical-align: 1px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #ffc38c;
+  background: rgba(255, 153, 51, 0.13);
+  border: 1px solid rgba(255, 153, 51, 0.35);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-decoration: none;
+}
+.cite:hover {
+  background: rgba(255, 153, 51, 0.85);
+  color: #1a1206;
+  border-color: transparent;
+}
+
+/* typing caret */
+.caret::after {
+  content: "▌";
+  color: var(--color-saffron);
+  animation: blink 1s steps(2) infinite;
+  margin-left: 1px;
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* subtle rise-in for messages */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.rise {
+  animation: rise 0.28s ease both;
+}
+
+/* marquee ticker */
+@keyframes slide {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.ticker {
+  animation: slide 90s linear infinite;
+}
+.ticker:hover {
+  animation-play-state: paused;
+}
+
+.card-hover {
+  transition: border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+}
+.card-hover:hover {
+  border-color: var(--color-line2);
+  background: var(--color-panel2);
+  transform: translateY(-1px);
+}
+
+.link-saffron {
+  color: #ffbe75;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 153, 51, 0.4);
+  transition: all 0.15s ease;
+}
+.link-saffron:hover {
+  color: #1a1206;
+  background: var(--color-saffron);
+  border-color: transparent;
+}
